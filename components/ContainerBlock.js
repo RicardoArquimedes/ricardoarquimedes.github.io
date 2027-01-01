@@ -4,13 +4,17 @@ import { useRouter } from "next/router";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 
+const SITE_URL = "https://ricardoarquimedes.github.io";
+
 export default function ContainerBlock({ children, ...customMeta }) {
   const router = useRouter();
 
+  const url = `${SITE_URL}${router.asPath.split(/[?#]/)[0]}`;
+
   const meta = {
-    title: "Ricardo Arquimedes - Developer",
-    description: `I've been developing websites for 5 years straight. Get in touch with me to know more.`,
-    image: "/avatar.png",
+    title: "Ricardo Arquímedes - Senior Frontend Developer",
+    description: "Ricardo Arquímedes, senior frontend developer in Medellín. Micro-frontends with Angular, TypeScript and AWS.",
+    image: `${SITE_URL}/og.jpg`,
     type: "website",
     ...customMeta,
   };
@@ -22,14 +26,14 @@ export default function ContainerBlock({ children, ...customMeta }) {
         <meta content={meta.description} name="description" />
         <meta
           property="og:url"
-          content={`https://ricardoarquimedes.github.io/${router.asPath}`}
+          content={url}
         />
         <link
           rel="canonical"
-          href={`https://ricardoarquimedes.github.io/${router.asPath}`}
+          href={url}
         />
         <meta property="og:type" content={meta.type} />
-        <meta property="og:site_name" content="Ricardo Arquimedes" />
+        <meta property="og:site_name" content="Ricardo Arquímedes" />
         <meta property="og:description" content={meta.description} />
         <meta property="og:title" content={meta.title} />
         <meta property="og:image" content={meta.image} />

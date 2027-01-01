@@ -15,7 +15,7 @@ export default function Home() {
   }, []);
 
   return (
-    <ContainerBlock title="Ricardo Arquimedes - Developer" description="...">
+    <ContainerBlock >
       <Hero />
       <FavouriteProjects />
       {/* <LatestCode repositories={repositories} /> */}

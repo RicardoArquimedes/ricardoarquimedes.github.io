@@ -4,7 +4,10 @@ import Contact from "../components/Contact";
 
 export default function contact() {
   return (
-    <ContainerBlock>
+    <ContainerBlock
+      title="Contact - Ricardo Arquímedes"
+      description="Contact Ricardo Arquímedes by email or LinkedIn."
+    >
       <Contact />
     </ContainerBlock>
   );
