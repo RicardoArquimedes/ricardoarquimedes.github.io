@@ -6,7 +6,6 @@ import userData from "@constants/data";
 
 export default function Navbar() {
   const router = useRouter();
-  console.log(router.asPath);
   const { theme, setTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
 
@@ -20,12 +19,12 @@ export default function Navbar() {
       <div className="flex  md:flex-row justify-between items-center">
        <Link href="/">
        <div className="space-x-2 flex :flex-row justify-between items-center">
-        <img className="h-10 w-10 "src="/favicon.ico"/>
+        <img className="h-10 w-10 rounded-full" src="/avatar-small.webp" alt="" width="40" height="40" />
       <div className="flex flex-col">
    
-            <h1 className="font-semibold text-xl dark:text-gray-100">
+            <p className="font-semibold text-xl dark:text-gray-100">
               {userData.name}
-            </h1>
+            </p>
             <p className="text-base font-light text-gray-500 dark:text-gray-300">
               {userData.designation}
             </p>
@@ -166,6 +165,7 @@ export default function Navbar() {
           </a> */}
           <a
             href={userData.socialLinks.linkedin}
+            aria-label="LinkedIn"
             className="text-base font-normal text-gray-600 dark:text-gray-300"
           >
             <svg

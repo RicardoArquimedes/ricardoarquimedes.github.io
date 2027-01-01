@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="h-0.5 w-full bg-white dark:bg-gray-700"></div>
         <div className="flex flex-col space-y-4 md:space-y-0 md:flex-row justify-between md:items-center mt-8">
           <div>
-            <p>&copy; Ricardo Arquimedes. All Rights Reserved.</p>
+            <p>&copy; Ricardo Arquímedes. All Rights Reserved.</p>
           </div>
           <div>
             {/* Support me by keeping this in the footer, please. :) */}
@@ -19,7 +19,7 @@ export default function Footer() {
                   className="hover:bg-red-500 rounded-md px-2 py-1  hover:text-gray-50"
                   href="https://www.linkedin.com/in/RicardoArquimedes/"
                 >
-                  Ricardo Arquimedes
+                  Ricardo Arquímedes
                 </a>
               </div>
             </div>
@@ -56,6 +56,7 @@ export default function Footer() {
               </svg>
             </a> */}
             <a
+              aria-label="LinkedIn"
               href={userData.socialLinks.linkedin}
               className="text-base font-normal text-gray-600 dark:text-gray-300"
             >
