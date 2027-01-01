@@ -52,7 +52,7 @@ const userData = {
       "I'm a senior frontend developer and AWS Certified Developer – Associate, working in banking since 2021. I specialize in micro-frontends with Angular and TypeScript, and I also work with React, Node.js and NestJS.",
       "I have hands-on experience with serverless architectures and AWS services such as Lambda, CloudFront and IAM in production. I enjoy improving existing platforms: simplifying complex solutions, improving performance, and making systems easier to maintain and cheaper to run.",
       "My main role has been development, but I pay close attention to the architectural decisions and trade-offs behind each system. I'm studying a Master's in Software Architecture at Politécnico Grancolombiano, and strengthening my skills in system design, event-driven patterns and distributed systems.",
-      "I use AI tools in my daily workflow, I've spoken at AWS Community Day, and I share what I learn on Instagram as @arquimedes.dev.",
+      "I use AI tools in my daily workflow, and I share what I learn on Instagram as @arquimedes.dev.",
     ],
   },
   experience: [
